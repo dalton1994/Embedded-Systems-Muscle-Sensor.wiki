@@ -19,12 +19,12 @@
       `}`
   
   
-  `void loop() {`
-    `// put your main code here, to run repeatedly:`
+      `void loop() {`
+        `// put your main code here, to run repeatedly:`
   
- ** `int muscleOutput = analogRead(Analog_IN);`**
-  **`float convertVoltage = muscleOutput *(5.0/1023.0); `**
-  **`Serial.println(voltage); `**
+     ** `int muscleOutput = analogRead(Analog_IN);`**
+      **`float convertVoltage = muscleOutput *(5.0/1023.0); `**
+      **`Serial.println(voltage); `**
 
   `if(voltage > 0.25){`
     `digitalWrite(LED_1, HIGH);`
@@ -63,4 +63,4 @@
       
   `}`
 
-The BOLD text is shown to highlight the code that was based off of the Arduino sample code that I used to begin this project. 
+The BOLD (**text**) is shown to highlight the code that was based off of the Arduino sample code that I used to begin this project. 
