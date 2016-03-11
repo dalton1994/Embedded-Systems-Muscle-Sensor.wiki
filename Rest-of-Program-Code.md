@@ -26,12 +26,12 @@
       **`float convertVoltage = muscleOutput *(5.0/1023.0); `**
       **`Serial.println(voltage); `**
 
-  `if(voltage > 0.25){`
-    `digitalWrite(LED_1, HIGH);`
-    `}`
-    `else {`
-      `digitalWrite(LED_1, LOW); `
-      `}`
+      `if(voltage > 0.25){`
+        `digitalWrite(LED_1, HIGH);`
+        `}`
+        `else {`
+          `digitalWrite(LED_1, LOW); `
+          `}`
 
   `if(voltage > 1){`
     `digitalWrite(LED_2, HIGH);`
