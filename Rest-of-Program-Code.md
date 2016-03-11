@@ -33,12 +33,12 @@
           ``digitalWrite(LED_1, LOW); ``
           ``}``
 
-  ``if(voltage > 1){``
-    ``digitalWrite(LED_2, HIGH);``
-    ``}``
-    ``else {``
-      ``digitalWrite(LED_2, LOW); ``
-      ``}``
+      ``if(voltage > 1){``
+        ``digitalWrite(LED_2, HIGH);``
+        ``}``
+        ``else {``
+          ``digitalWrite(LED_2, LOW); ``
+          ``}``
 
       ``if(voltage > 1.75){``
     ``digitalWrite(LED_3, HIGH);``
