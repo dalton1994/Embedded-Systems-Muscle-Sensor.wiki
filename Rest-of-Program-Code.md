@@ -1,22 +1,22 @@
- `void setup() {`
-    `//macro setup to make the code more usable on several platforms`
-    `#define LED_1 13 `
-    `#define LED_2 12 `
-    `#define LED_3 8`
-    `#define LED_4 7 `
-    `#define LED_5 4 `
-    `#define Analog_IN A0 `
-    `// put your setup code here, to run once:`
-  **`Serial.begin(9600); `**
+     `void setup() {`
+        `//macro setup to make the code more usable on several platforms`
+        `#define LED_1 13 `
+        `#define LED_2 12 `
+        `#define LED_3 8`
+        `#define LED_4 7 `
+        `#define LED_5 4 `
+        `#define Analog_IN A0 `
+        `// put your setup code here, to run once:`
+      **`Serial.begin(9600); `**
   
-  `//setting up input and output pins here`
-  `pinMode(LED_1, OUTPUT); `
-  `pinMode(LED_2, OUTPUT);`
-  `pinMode(LED_3, OUTPUT);`
-  `pinMode(LED_4, OUTPUT);`
-  `pinMode(LED_5, OUTPUT); `
-  `pinMode(Analog_IN, INPUT); `
-  `}`
+      `//setting up input and output pins here`
+      `pinMode(LED_1, OUTPUT); `
+      `pinMode(LED_2, OUTPUT);`
+      `pinMode(LED_3, OUTPUT);`
+      `pinMode(LED_4, OUTPUT);`
+      `pinMode(LED_5, OUTPUT); `
+      `pinMode(Analog_IN, INPUT); `
+      `}`
   
   
   `void loop() {`
