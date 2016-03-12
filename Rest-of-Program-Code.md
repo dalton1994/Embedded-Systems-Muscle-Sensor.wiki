@@ -24,37 +24,37 @@
   
      `** `int muscleOutput = analogRead(Analog_IN);`**`
       `**`float convertVoltage = muscleOutput *(5.0/1023.0); `**`
-      `**`Serial.println(voltage); `**`
+      `**`Serial.println(convertVoltage); `**`
 
-      ``if(voltage > 0.25){``
+      ``if(convertVoltage > 0.25){``
         ``digitalWrite(LED_1, HIGH);``
         ``}``
         ``else {``
           ``digitalWrite(LED_1, LOW); ``
           ``}``
 
-      ``if(voltage > 1){``
+      ``if(convertVoltage > 1){``
         ``digitalWrite(LED_2, HIGH);``
         ``}``
         ``else {``
           ``digitalWrite(LED_2, LOW); ``
           ``}``
 
-      ``if(voltage > 1.75){``
+      ``if(convertVoltage > 1.75){``
     ``digitalWrite(LED_3, HIGH);``
     ``}``
     ``else {``
       ``digitalWrite(LED_3, LOW); ``
       ``}``
 
-      ``if(voltage > 2.5){``
+      ``if(convertVoltage > 2.5){``
     ``digitalWrite(LED_4, HIGH);``
     ``}``
     ``else {``
       ``digitalWrite(LED_4, LOW); ``
       ``}``
 
-      ``if(voltage > 3.1){``
+      ``if(convertVoltage > 3.1){``
     ``digitalWrite(LED_5, HIGH);``
     ``}``
     ``else {``
@@ -63,4 +63,4 @@
       
   ``}``
 
-`The BOLD (**text**) is shown to highlight the code that was based off of the Arduino sample code that I used to begin this project. `
+`The BOLD (**text**) is shown to highlight the code that was based off of the Arduino sample code that I used to begin this project and is not my original code. 
